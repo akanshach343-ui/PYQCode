@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - PYQ Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="auth-header">
+                <div class="logo" style="justify-content: center; margin-bottom: 16px;">
+                    <!-- <span class="logo-icon">📚</span>
+                    <span class="logo-text">PYQ Hub</span> -->
+                    <svg width="180" height="50" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Background Circle -->
+                        <circle cx="25" cy="25" r="20" fill="#4F46E5" />
+
+                        <!-- Document Icon -->
+                        <rect x="18" y="15" width="14" height="18" rx="2" fill="white" />
+                        <line x1="20" y1="20" x2="30" y2="20" stroke="#4F46E5" stroke-width="1.5" />
+                        <line x1="20" y1="24" x2="30" y2="24" stroke="#4F46E5" stroke-width="1.5" />
+                        <line x1="20" y1="28" x2="27" y2="28" stroke="#4F46E5" stroke-width="1.5" />
+
+                        <!-- Text -->
+                        <text x="55" y="30" font-family="Arial, sans-serif" font-size="20" fill="#111827"
+                            font-weight="bold">
+                            PYQ Hub
+                        </text>
+                    </svg>
+                </div>
+                <h1>Create account</h1>
+                <p>Start accessing thousands of papers</p>
+            </div>
+
+            <form id="signupForm">
+                <div class="form-group">
+                    <label class="form-label" for="name">Full Name</label>
+                    <input type="text" id="name" class="form-input" placeholder="John Doe" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="email">Email</label>
+                    <input type="email" id="email" class="form-input" placeholder="you@example.com" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="university">University</label>
+                    <select id="university" class="form-input" required>
+                        <option value="">Select your university</option>
+                        <option value="du">Delhi University</option>
+                        <option value="mu">Mumbai University</option>
+                        <option value="jnu">JNU</option>
+                        <option value="iit">IIT Delhi</option>
+                    </select>
+                    <span class="error-message" id="universityError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="password">Password</label>
+                    <input type="password" id="password" class="form-input" placeholder="Create a password" required>
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="confirmPassword">Confirm Password</label>
+                    <input type="password" id="confirmPassword" class="form-input" placeholder="Re-enter password"
+                        required>
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <div style="margin-bottom: 24px;">
+                    <label
+                        style="display: flex; align-items: start; gap: 8px; font-size: 13px; color: var(--text-light);">
+                        <input type="checkbox" style="width: auto; margin-top: 4px;" required>
+                        I agree to the Terms of Service and Privacy Policy
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-primary" style="width: 100%; padding: 12px;">
+                    Create Account
+                </button>
+            </form>
+
+            <div class="auth-footer">
+                Already have an account? <a href="login.html">Sign in</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
